@@ -42,3 +42,14 @@
 /* Calendar blog post: uses the existing On Exams article design */
 .calendar-article-page .article-figure img{max-height:none;width:auto;max-width:100%;height:auto;object-fit:contain;}
 .calendar-article-page .article-figure{max-width:730px;}
+
+/* Montessori article additions */
+.montessori-page .montessori-principles{max-width:730px;margin:0 auto 34px;padding-left:28px;color:#40564e;font-size:17px;line-height:1.9}
+.montessori-page .montessori-principles li{padding-left:8px;margin-bottom:15px}
+.montessori-page .montessori-principles li::marker{color:var(--green);font-weight:700}
+.montessori-page .montessori-highlight{font-weight:700;color:var(--ink)}
+.montessori-page .montessori-references{max-width:730px;margin:0 auto;padding-left:0;list-style:none;color:#52665d;font-size:14px;line-height:1.8;overflow-wrap:anywhere}
+.montessori-page .montessori-references li{margin-bottom:16px;padding-left:1.5em;text-indent:-1.5em}
+.montessori-page .article-figure img{max-height:650px}
+.montessori-page .article-figure figcaption{margin-top:9px;color:var(--muted);font-size:13px}
+@media(max-width:750px){.montessori-page .montessori-principles{font-size:16px;line-height:1.8;padding-left:24px}}
