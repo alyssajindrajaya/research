@@ -62,3 +62,32 @@
  .about>div:first-child,.about-photo,.about>.bodycopy{grid-column:1;grid-row:auto}
  .about-photo img{max-width:300px}
 }
+
+
+/* Center homepage hero without photo */
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 570px;
+    padding: 75px 6%;
+    text-align: center;
+}
+
+.hero-inner {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.hero .lead {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero .actions {
+    justify-content: center;
+}
+
